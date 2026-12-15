@@ -1,6 +1,6 @@
 {
-  "timestamp_utc": "2026-12-13T01:14:45.193355+00:00",
-  "unique_dois": 196,
+  "timestamp_utc": "2026-12-15T06:45:16.983361+00:00",
+  "unique_dois": 197,
   "queries": 7,
   "errors": [],
   "warning": "Metadata search only. Relevance and novelty require manual full-text equation comparison."
